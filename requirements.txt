@@ -1,0 +1,15 @@
+# ClearNet runtime dependencies.
+#
+# Python 3.11+ required (uses tomllib from stdlib and modern ast features).
+
+# GUI framework. Required.
+customtkinter>=5.2.0
+
+# System and network metadata. Optional but strongly recommended —
+# ClearNet degrades gracefully without it, but loses most of what
+# makes it useful.
+psutil>=5.9.0
+
+# Used only for optional public IP / ASN lookup. ClearNet falls
+# back cleanly when this is missing.
+requests>=2.31.0
