@@ -1,0 +1,19 @@
+[plugin]
+id = "gateway_neighbor_watch"
+name = "Gateway / Neighbor Watch"
+version = "1.0.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Watches the local gateway and neighbor cache for gateway MAC changes and newly observed neighbors."
+api_version = 2
+category = "Neighborhood"
+risk_level = "low"
+
+[capabilities]
+scopes = ["neighborhood:read", "storage:read", "storage:write", "reports:write"]
+events = ["manual_run", "neighborhood_checked"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = true
+system_commands = false
+requires_admin = false

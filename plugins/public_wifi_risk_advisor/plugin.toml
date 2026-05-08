@@ -1,0 +1,19 @@
+[plugin]
+id = "public_wifi_risk_advisor"
+name = "Public Wi-Fi Risk Advisor"
+version = "1.0.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Reviews the current Wi-Fi/security context and gives a plain-language risk summary for public or guest networks."
+api_version = 2
+category = "Privacy"
+risk_level = "low"
+
+[capabilities]
+scopes = ["settings:read", "reports:write", "actions:request"]
+events = ["manual_run"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = false
+system_commands = true
+requires_admin = false

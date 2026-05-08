@@ -1,0 +1,19 @@
+[plugin]
+id = "network_posture_summary"
+name = "Network Posture Summary"
+version = "1.0.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Combines health, exposure, profile, neighborhood, and settings context into one compact defensive summary."
+api_version = 2
+category = "Reports"
+risk_level = "low"
+
+[capabilities]
+scopes = ["health:read", "exposure:read", "profiles:read", "neighborhood:read", "settings:read", "reports:write"]
+events = ["manual_run", "report_building"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = false
+system_commands = false
+requires_admin = false

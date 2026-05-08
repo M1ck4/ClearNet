@@ -1,0 +1,19 @@
+[plugin]
+id = "quiet_hours_pulse_guard"
+name = "Quiet Hours Pulse Guard"
+version = "1.1.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Reviews Pulse history for traffic during likely quiet hours, useful for spotting background sync, updates, or unexpected activity."
+api_version = 2
+category = "Pulse"
+risk_level = "low"
+
+[capabilities]
+scopes = ["pulse:read", "reports:write"]
+events = ["manual_run", "pulse_completed"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = false
+system_commands = false
+requires_admin = false

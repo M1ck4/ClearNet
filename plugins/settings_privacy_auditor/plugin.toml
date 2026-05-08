@@ -1,0 +1,19 @@
+[plugin]
+id = "settings_privacy_auditor"
+name = "Settings Privacy Auditor"
+version = "1.0.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Reviews ClearNet settings for local-first/privacy posture and explains which features may contact external services."
+api_version = 2
+category = "Privacy"
+risk_level = "info"
+
+[capabilities]
+scopes = ["settings:read", "reports:write", "actions:request"]
+events = ["manual_run"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = false
+system_commands = false
+requires_admin = false

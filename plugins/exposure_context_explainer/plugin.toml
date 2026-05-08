@@ -1,0 +1,19 @@
+[plugin]
+id = "exposure_context_explainer"
+name = "Exposure Context Explainer"
+version = "1.0.0"
+author = "Michael L Neivandt / ClearNet"
+description = "Turns exposure findings into a clearer practical explanation, especially for common Windows services on local networks."
+api_version = 2
+category = "Exposure"
+risk_level = "low"
+
+[capabilities]
+scopes = ["exposure:read", "reports:write", "actions:request"]
+events = ["manual_run", "exposure_completed"]
+network_access = false
+internet_access = false
+filesystem_reads = false
+filesystem_writes = false
+system_commands = false
+requires_admin = false
